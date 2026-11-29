@@ -1,6 +1,6 @@
 {
- "key": "529dc952",
- "stars": 81,
+ "key": "23ddcc10",
+ "stars": 82,
  "contributions": 152,
  "repos": 26,
  "followers": 16,
@@ -175,7 +175,7 @@
    "url": "https://github.com/Dreamucxe/ProcessLens",
    "text": "An Android process observatory that never fabricates a reading — live CPU, memory, processes, threads, wake locks and battery, with every restricted metric labelled instead of guessed. Kotlin, Compose, no network permission.",
    "fork": false,
-   "stars": 25,
+   "stars": 26,
    "language": "Kotlin",
    "topics": [
     "android",
