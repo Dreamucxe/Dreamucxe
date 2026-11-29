@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Dreamucxe/GameCore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gamecore-dark.svg"><img src="assets/project-gamecore-light.svg" width="49%" alt="GameCore"></picture></a>&nbsp;<a href="https://github.com/Dreamucxe/ProcessLens"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-processlens-dark.svg"><img src="assets/project-processlens-light.svg" width="49%" alt="ProcessLens"></picture></a>
-
-<a href="https://github.com/Dreamucxe/APKStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-apkstudio-dark.svg"><img src="assets/project-apkstudio-light.svg" width="49%" alt="APKStudio"></picture></a>&nbsp;<a href="https://github.com/Dreamucxe/NEXTERM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nexterm-dark.svg"><img src="assets/project-nexterm-light.svg" width="49%" alt="NEXTERM"></picture></a>
+<a href="https://github.com/Dreamucxe/GameCore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gamecore-dark.svg"><img src="assets/project-gamecore-light.svg" width="49%" alt="GameCore"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
